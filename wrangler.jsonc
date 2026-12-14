@@ -1,0 +1,10 @@
+{
+  "name": "jayjaytestweb",
+  "compatibility_date": "2025-10-01",
+  "main": "worker.js",
+  "workers_dev": true,
+  "build": {
+    "command": "mkdir -p dist && cp index.html catalog.js dist/"
+  },
+  "assets": { "directory": "./dist" }
+}
